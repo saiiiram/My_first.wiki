@@ -1,0 +1,2 @@
+We offer customized [Campus Management System](https://www.datadotlabs.com/campus-management-system/) for Colleges/Universities/Schools. Our CMS solution takes care of end-to-end academic & administrative operations.
+For more details : https://www.datadotlabs.com/campus-management-system/
